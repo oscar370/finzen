@@ -4,7 +4,13 @@ import { TanStackRouterDevtoolsPanel } from "@tanstack/react-router-devtools";
 import { getLocale } from "../paraglide/runtime.js";
 
 import { Providers } from "@/components/providers/index.js";
+import ogImage from "../../docs/screenshot-home.png?url";
 import appCss from "../styles.css?url";
+
+const SITE_URL = "https://finzenapp.net";
+const SITE_TITLE = "Finzen";
+const SITE_DESCRIPTION =
+  "Offline-first personal finance app for tracking income, expenses, and monthly budgets, with optional Google Drive backup.";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -17,7 +23,27 @@ export const Route = createRootRoute({
         content: "width=device-width, initial-scale=1",
       },
       {
-        title: "Finzen",
+        title: SITE_TITLE,
+      },
+      {
+        name: "description",
+        content: SITE_DESCRIPTION,
+      },
+      {
+        property: "og:title",
+        content: SITE_TITLE,
+      },
+      {
+        property: "og:description",
+        content: SITE_DESCRIPTION,
+      },
+      {
+        property: "og:type",
+        content: "website",
+      },
+      {
+        property: "og:image",
+        content: new URL(ogImage, SITE_URL).href,
       },
     ],
     links: [
