@@ -30,7 +30,7 @@
     "@tanstack/react-start": "latest",
     "better-auth": "^1.7.30",
     "class-variance-authority": "^0.7.1",
-    "cn": "^0.4.0",
+    "cn": "^0.5.2",
     "dexie": "^4.4.7",
     "dexie-export-import": "^4.4.2",
     "dexie-react-hooks": "^4.4.0",
