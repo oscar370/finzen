@@ -45,7 +45,7 @@
   "devDependencies": {
     "@cloudflare/vite-plugin": "^1.72.2",
     "@inlang/cli": "^3.9.1",
-    "@inlang/paraglide-js": "^2.29.3",
+    "@inlang/paraglide-js": "^3.5.1",
     "@tanstack/devtools-vite": "latest",
     "@tanstack/eslint-config": "latest",
     "@tanstack/router-cli": "^1.168.2",
